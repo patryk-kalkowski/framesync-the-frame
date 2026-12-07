@@ -1,0 +1,15 @@
+services:
+  framesync:
+    build: .
+    restart: unless-stopped
+    environment:
+      FRAME_SYNC_ALLOWED_FRAME_ORIGINS: "${FRAME_SYNC_ALLOWED_FRAME_ORIGINS:-}"
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - framesync-data:/data
+      - framesync-photos:/photos
+
+volumes:
+  framesync-data:
+  framesync-photos:

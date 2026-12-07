@@ -1,0 +1,32 @@
+# Local config & secrets
+config.conf
+.env
+*.key
+
+# Runtime data & media
+/status.json
+/status.api.tmp
+/tv-gallery.json
+/favorites-state.json
+data/
+photos/
+*.log
+
+# Python & tests
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# IDE & OS
+.agent
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

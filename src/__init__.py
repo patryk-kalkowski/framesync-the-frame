@@ -1,0 +1,1 @@
+"""FrameSync application package."""
